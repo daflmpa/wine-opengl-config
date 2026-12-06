@@ -1,6 +1,6 @@
 #!/bin/bash
 # Wine OpenGL Force Installer - Single command setup
-# Usage: curl -fsSL https://raw.githubusercontent.com/daflmpa/wine-opengl-config/main/install.sh | bash
+# Usage: curl -fsSL https://raw.githubusercontent.com/daflmpa/wine-opengl-config/master/install.sh | bash
 
 set -e
 
