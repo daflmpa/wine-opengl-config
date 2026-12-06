@@ -65,3 +65,12 @@ env | grep -E "VK_|WINE_|DXVK_|MESA_"
 # Test Wine
 wine --version
 ```
+
+## 🙏 Contributors & Acknowledgments
+
+- **daflmpa** - Creator & maintainer
+- **NVIDIA AI** - Inspiration & AI assistance
+
+---
+
+*Made with ❤️ for the Wine/Linux gaming community*
