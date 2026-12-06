@@ -1,0 +1,71 @@
+<svg width="1280" height="640" viewBox="0 0 1280 640" xmlns="http://www.w3.org/2000/svg">
+  <!-- Gradient Background -->
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117"/>
+      <stop offset="50%" style="stop-color:#161b22"/>
+      <stop offset="100%" style="stop-color:#0d1117"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff"/>
+      <stop offset="100%" style="stop-color:#3fb950"/>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff"/>
+      <stop offset="100%" style="stop-color:#3fb950"/>
+    </linearGradient>
+  </defs>
+  
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  
+  <!-- Decorative elements -->
+  <circle cx="100" cy="100" r="80" fill="url(#accent)" opacity="0.1"/>
+  <circle cx="1180" cy="540" r="120" fill="url(#accent)" opacity="0.08"/>
+  <circle cx="640" cy="320" r="200" fill="url(#accent)" opacity="0.03"/>
+  
+  <!-- Wine Glass Icon (simplified) -->
+  <g transform="translate(180, 200)" opacity="0.15">
+    <path d="M 60 20 L 60 100 L 100 140 L 20 140 L 20 100 L 60 100 L 60 20" fill="none" stroke="url(#accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="60" cy="20" rx="40" ry="8" fill="none" stroke="url(#accent)" stroke-width="4"/>
+  </g>
+  
+  <!-- Main Title -->
+  <text x="640" y="220" text-anchor="middle" font-family="system-ui, sans-serif" font-size="64" font-weight="800" fill="url(#textGrad)">Wine OpenGL Force</text>
+  
+  <!-- Subtitle -->
+  <text x="640" y="290" text-anchor="middle" font-family="system-ui, sans-serif" font-size="24" fill="#c9d1d9">Force Wine to use OpenGL instead of Vulkan</text>
+  
+  <!-- Badges Row -->
+  <g transform="translate(640, 350)">
+    <!-- Linux Badge -->
+    <rect x="-300" y="0" width="140" height="40" rx="20" fill="#fcc624" opacity="0.2" stroke="#fcc624" stroke-width="2"/>
+    <text x="-230" y="27" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#fcc624">Linux</text>
+    
+    <!-- OpenGL Badge -->
+    <rect x="-130" y="0" width="140" height="40" rx="20" fill="#5586a4" opacity="0.2" stroke="#5586a4" stroke-width="2"/>
+    <text x="-60" y="27" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#5586a4">OpenGL</text>
+    
+    <!-- Wine Badge -->
+    <rect x="40" y="0" width="140" height="40" rx="20" fill="#58a6ff" opacity="0.2" stroke="#58a6ff" stroke-width="2"/>
+    <text x="110" y="27" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#58a6ff">Wine</text>
+    
+    <!-- Gaming Badge -->
+    <rect x="210" y="0" width="140" height="40" rx="20" fill="#a371f7" opacity="0.2" stroke="#a371f7" stroke-width="2"/>
+    <text x="280" y="27" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="bold" fill="#a371f7">Gaming</text>
+  </g>
+  
+  <!-- One-liner command -->
+  <rect x="200" y="430" width="880" height="80" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="640" y="460" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#8b949e">One-line install:</text>
+  <text x="640" y="490" text-anchor="middle" font-family="monospace" font-size="16" fill="#c9d1d9">curl -fsSL https://raw.githubusercontent.com/daflmpa/wine-opengl-config/master/install.sh | bash</text>
+  
+  <!-- Tags at bottom -->
+  <text x="640" y="560" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#8b949e">
+    linux • opengl • wine • gaming • vulkan • dxvk • vkd3d • mesa • bash • script • nvidia • amd • intel
+  </text>
+  
+  <!-- Footer -->
+  <text x="640" y="610" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#484f58">
+    github.com/daflmpa/wine-opengl-config  •  MIT License  •  Made for Linux Gamers
+  </text>
+</svg>
